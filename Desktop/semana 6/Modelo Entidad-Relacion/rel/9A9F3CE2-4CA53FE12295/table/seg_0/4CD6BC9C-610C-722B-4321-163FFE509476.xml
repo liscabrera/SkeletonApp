@@ -1,0 +1,95 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4CD6BC9C-610C-722B-4321-163FFE509476" name="RESERVA_HAB">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<ordsAlias>relation_6</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="HABITACION_id_habitacion" id="B7FB78BA-6619-2A7C-BDDE-BFD786B23983">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6F1D227B-C940-2980-7F8A-7DE4F2E4EE0F" referredColumn="CB30B42B-185C-5142-17AA-8EC0C82CB250"/>
+</associations>
+</Column>
+<Column name="HABITACION_id_hotel" id="5EB54C04-9D74-4670-0CC7-2707D5537D25">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6F1D227B-C940-2980-7F8A-7DE4F2E4EE0F" referredColumn="35C76E1F-CC6E-EEB6-7175-F83F0264CAE3"/>
+</associations>
+</Column>
+<Column name="RESERVA_id_reserva" id="6DDAD293-D8D0-A2B6-5536-CB29B812A5DF">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4B4AD7D4-371C-4F0D-25AC-DF7BF6D81773" referredColumn="5957C4EB-73C3-6AB8-F9EE-9D207CA48504"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0D9F8BAF-BECC-A71A-1ABD-E0D33A6C7A1A" name="Relation_6_PK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B7FB78BA-6619-2A7C-BDDE-BFD786B23983"/>
+<colUsage columnID="5EB54C04-9D74-4670-0CC7-2707D5537D25"/>
+<colUsage columnID="6DDAD293-D8D0-A2B6-5536-CB29B812A5DF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2D35F7A2-4516-48C2-C4D0-AB0FDCD4C0D9" name="Relation_6_HABITACION_FK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>4AD5D465-E33D-3944-78A1-51FB4F53CE94</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B7FB78BA-6619-2A7C-BDDE-BFD786B23983"/>
+<colUsage columnID="5EB54C04-9D74-4670-0CC7-2707D5537D25"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6FCE713C-85BE-28CE-9D98-21836837E376" name="Relation_6_RESERVA_FK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>4AD5D465-E33D-3944-78A1-51FB4F53CE94</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6DDAD293-D8D0-A2B6-5536-CB29B812A5DF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

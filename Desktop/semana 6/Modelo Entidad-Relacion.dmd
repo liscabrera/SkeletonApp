@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Modelo Entidad-Relacion" id="BDCBF7F4-B48A-25C1-1005-0901D3432C76" version="3.5">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:54:58 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>BDCBF7F4-B48A-25C1-1005-0901D3432C76</designId>
+</OSDM_Design>

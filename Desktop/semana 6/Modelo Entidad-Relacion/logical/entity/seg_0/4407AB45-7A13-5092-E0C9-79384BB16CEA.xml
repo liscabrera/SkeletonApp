@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="4407AB45-7A13-5092-E0C9-79384BB16CEA" name="HOTEL">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:00:33 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_hotel" id="6D0B05A4-200A-0CDB-8787-2D27A52F2C1E">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:00:40 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_hotel" id="4C114A4F-D44D-B95A-ADB5-2F18F1775D66">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:00:58 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion_hotel" id="A48C4C1F-AFBE-F476-01BF-087FD3D7EB24">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:01:08 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono_hotel" id="62EB2DEC-AD37-FCEC-B7DF-4C3898A0BBF8">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:01:31 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="email_hotel" id="7B2D5D01-5E0F-C29B-8761-B324EC0008E2">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:01:45 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F2C991E9-0F94-0591-965A-F8D2A7C53676" name="HOTEL PK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:00:55 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6D0B05A4-200A-0CDB-8787-2D27A52F2C1E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

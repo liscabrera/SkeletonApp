@@ -1,0 +1,101 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="0876DF68-5977-99F8-686E-CD6B0273B26F" name="HABITACION">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:58:11 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_habitacion" id="81C72464-F8FA-5CFE-057E-3DA4EC9C45A6">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:58:16 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_hab" id="47E88472-FEA6-8C8C-D81B-B28E1A8FDDF4">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:58:58 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="precio_hab" id="E69D2959-8298-08A9-AFE5-B9C8C3B40E53">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:59:15 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado_hab" id="12EAD88F-70EA-651B-7D13-C61E13D144EA">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:59:32 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_hotel" id="F5C2351F-BC51-1B34-2E00-058B6E5DD94D">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:21:06 UTC</createdTime>
+<generatorID>3AAD535C-DAAE-E446-5830-AFCD38269213</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<referedAttribute>6D0B05A4-200A-0CDB-8787-2D27A52F2C1E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="8B5C45F3-CE28-EFB1-E103-E5A3499BF6AF" name="HABITACION PK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:58:53 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>81C72464-F8FA-5CFE-057E-3DA4EC9C45A6</attributeRef>
+<attributeRef>F5C2351F-BC51-1B34-2E00-058B6E5DD94D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

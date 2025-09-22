@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_6" directorySegmentName="seg_0" id="4AD5D465-E33D-3944-78A1-51FB4F53CE94">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:20:57 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>0876DF68-5977-99F8-686E-CD6B0273B26F</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2E6575A0-5753-E228-7A02-8F85FA98E1E0</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

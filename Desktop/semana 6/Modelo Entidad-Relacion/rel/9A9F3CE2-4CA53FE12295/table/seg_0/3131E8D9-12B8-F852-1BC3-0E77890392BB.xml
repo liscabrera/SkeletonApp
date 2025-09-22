@@ -1,0 +1,138 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3131E8D9-12B8-F852-1BC3-0E77890392BB" name="ADMINISTRADOR">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>7EA46617-713E-A650-570B-CC1601B62693</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="numrut_admin" id="2C127E13-9656-E419-20F2-6910C599742A">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>BA2611D9-90E5-4B85-3466-265737A81ACF</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_admin" id="B14B19F7-51AD-2E9D-5503-74B68DBB5684">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>725F893F-663D-62A9-99EB-C2C8CC64C645</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ap_pat_admin" id="7F33E43D-F080-B5DF-8382-8E69EB99D3AB">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>45154BFD-ABF9-3111-39C6-1F3E0E277E64</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ap_mat_admin" id="7995B7DB-163B-D092-8863-0738BA44F9DF">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>BCFA16B4-AB39-42EA-CE1B-C2462579CD6E</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion_admin" id="AB4D867F-A726-0BE3-5731-73EE9AF24E56">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>5244C54B-5889-4560-0052-257060478B7E</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono_admin" id="E2419D2A-9B5F-5E31-BA3B-6CF6304AF4D5">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>C09B46D3-FC31-DD15-A444-ABED4FFB6ACC</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="email_admin" id="3790ABF7-0F80-5F62-CDC0-43D6C32DDEDC">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>EBC9CD89-4FF8-665B-B5F0-E886FCD9B426</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="HOTEL_id_hotel" id="47B90E26-D4D1-027D-5647-6C6D3D59372C">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>0B3FABF3-DC22-BCDC-2D83-2A50D940691F</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9F9F4FCC-5FAA-BEEF-8951-6230F53474E7" referredColumn="6E757BD9-D1A9-59DD-6FD9-93AEAB40599F"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="271E39BF-705B-F461-0AA9-00AE146FA9ED" name="ADMINISTRADOR_PK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>D29B33EF-39B2-910C-01B9-BB505BBBCAD3</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2C127E13-9656-E419-20F2-6910C599742A"/>
+<colUsage columnID="47B90E26-D4D1-027D-5647-6C6D3D59372C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AAD9B4C3-88E2-E50B-99DE-782F205F959F" name="ADMINISTRADOR_HOTEL_FK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>7106524C-842E-C7D7-6700-76E2CE06DD9A</generatorID>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="47B90E26-D4D1-027D-5647-6C6D3D59372C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

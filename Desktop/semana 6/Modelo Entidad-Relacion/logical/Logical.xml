@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="4A1B7289-C6E8-8B05-DFE5-5EE77775DE6E" mainViewID="0DAC2D0E-E19B-9676-7ED9-C00933D5B89C">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:54:58 UTC</createdTime>
+<ownerDesignName>Modelo Entidad-Relacion</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>
