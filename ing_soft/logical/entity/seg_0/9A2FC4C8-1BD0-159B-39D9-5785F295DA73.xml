@@ -1,0 +1,140 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9A2FC4C8-1BD0-159B-39D9-5785F295DA73" name="CLIENTE">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:02:37 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="numrut_cliente" id="D3A89C09-1443-59C3-59F9-605AB1541171">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:02:44 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_cli" id="300FE23D-8C2B-4DB4-42BA-17EC50939964">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:03:18 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ap_pat_cli" id="905114C5-3BF2-EEED-2B32-EA63B9D384B1">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:04:34 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ap_mat_cli" id="EA3832DC-7D22-ED98-502D-6ED376599B67">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:05:07 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion_cli" id="269B2D06-1BFE-818A-4746-2B22B08FABB2">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:03:44 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono_cli" id="B1184208-DF98-DDB2-3F12-DAF2B3790F32">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:04:05 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="email_cli" id="77D18583-51F6-B909-3FAC-1E342AD5A0C2">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:04:21 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_reserva" id="96D7806D-DBD1-51E5-9235-4CBEB8BC4175">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:20:45 UTC</createdTime>
+<generatorID>5DBC2BBB-5FFA-F37E-C691-5F69112FB1AE</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<referedAttribute>F19B170B-83AE-297A-E78F-35F34C1B8BD8</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F90358B3-B621-D5EE-ECC6-F6AD2E54BDC7" name="CLIENTE PK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:03:16 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>D3A89C09-1443-59C3-59F9-605AB1541171</attributeRef>
+<attributeRef>96D7806D-DBD1-51E5-9235-4CBEB8BC4175</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

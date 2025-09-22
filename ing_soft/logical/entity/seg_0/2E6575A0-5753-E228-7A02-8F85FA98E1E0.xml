@@ -1,0 +1,95 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2E6575A0-5753-E228-7A02-8F85FA98E1E0" name="RESERVA">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:56:04 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_reserva" id="F19B170B-83AE-297A-E78F-35F34C1B8BD8">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:56:15 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_reserva" id="66BEF838-1BCC-6613-B372-06E2EC76F8B8">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:56:51 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_inicio_reserva" id="0D3E7C8E-4AE1-53A0-09A5-C03E6DFCB52E">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:57:05 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_fin_reserva" id="7522735F-7B80-C17C-0E74-E7552804EFF0">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:57:29 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado_reserva" id="50CFF92C-B833-8813-0DBC-043019B8092D">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:57:37 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="EF3B7A99-A29C-4EB8-F9C8-36497517B468" name="RESERVA PK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 01:56:49 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>F19B170B-83AE-297A-E78F-35F34C1B8BD8</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

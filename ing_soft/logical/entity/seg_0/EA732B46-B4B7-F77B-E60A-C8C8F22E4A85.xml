@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EA732B46-B4B7-F77B-E60A-C8C8F22E4A85" name="PAGO">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:15:37 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_pago" id="872C372B-6538-22FE-4799-6A42B9A90A03">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:15:44 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="monto_pago" id="4E6321AE-9F7A-3689-B648-E80E579E1FDC">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:15:59 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_pago" id="D2BFEB05-C461-F1CC-EE1B-B8EC29A345DB">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:16:19 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="metodo_pago" id="C89F52A4-20F2-E0B8-B757-A11E159C7FEF">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:16:32 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_reserva" id="22C662B7-E727-17A2-3871-3D2B88739A3D">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:20:05 UTC</createdTime>
+<generatorID>7E271F3D-A5B7-EED6-C5A4-77E0C3E73022</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<referedAttribute>F19B170B-83AE-297A-E78F-35F34C1B8BD8</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="9C3141F0-101F-3FAC-5E67-15EC5902438A" name="PAGO PK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:15:59 UTC</createdTime>
+<ownerDesignName>ing_soft</ownerDesignName>
+<engineerTo>
+<item key="9A9F3CE2-4A83-A9C9-9D6B-4CA53FE12295" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>872C372B-6538-22FE-4799-6A42B9A90A03</attributeRef>
+<attributeRef>22C662B7-E727-17A2-3871-3D2B88739A3D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

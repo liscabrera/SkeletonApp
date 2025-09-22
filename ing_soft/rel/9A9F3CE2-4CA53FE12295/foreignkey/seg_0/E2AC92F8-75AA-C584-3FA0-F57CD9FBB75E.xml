@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E2AC92F8-75AA-C584-3FA0-F57CD9FBB75E" containerWithKeyObject="56F25445-8A23-FE9D-A107-93B514AC6521" localFKIndex="F73F5C04-AA75-3B85-1B96-88F4ED0C7030" name="SERVICIOS_EXTRAS_RESERVA_FK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>8A989BCC-A566-7ADB-48CC-82B8F3EB5193</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<referredTableLongName>RESERVA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>D6209970-0E40-EFB2-F2C2-E481C6482251</referredTableID>
+<keyObject>3F0DD953-206C-ABA5-80B7-46646C651EB2</keyObject>
+<referredKeyID>3F0DD953-206C-ABA5-80B7-46646C651EB2</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_reserva</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

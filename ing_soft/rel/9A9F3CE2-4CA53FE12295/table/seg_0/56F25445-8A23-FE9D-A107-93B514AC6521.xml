@@ -1,0 +1,90 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="56F25445-8A23-FE9D-A107-93B514AC6521" name="SERVICIOS_EXTRAS">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>A9E954AA-E8A5-53EF-2D69-670D0F21E9D6</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_servicio" id="0872E6F9-9B0D-14D6-7451-F4283AE6F15D">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>82583E5D-BE92-F7C0-C77F-64820A81DA0C</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_servicio" id="D810B519-2085-AA05-45A4-A16523E6E52B">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>F069080E-C289-047F-3D6C-DDAF42B67DF8</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="valor_servicio" id="5C6B440F-EC2D-B5FB-8F99-AA1BF4DC7BA7">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>FF116456-5588-8CE8-B479-FE19790BDF9B</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESERVA_id_reserva" id="CFED93FE-4340-173F-6D82-F9BEC05EDAF3">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>325D43D8-6810-A6D6-A271-C0F4D4B7D8B6</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E2AC92F8-75AA-C584-3FA0-F57CD9FBB75E" referredColumn="5957C4EB-73C3-6AB8-F9EE-9D207CA48504"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D9BB14E2-A503-23EB-9B1B-FF8D55A1F9AF" name="SERVICIOS_EXTRAS_PK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>AC75C66F-B277-193A-5FB1-3299406BD809</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0872E6F9-9B0D-14D6-7451-F4283AE6F15D"/>
+<colUsage columnID="CFED93FE-4340-173F-6D82-F9BEC05EDAF3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F73F5C04-AA75-3B85-1B96-88F4ED0C7030" name="SERVICIOS_EXTRAS_RESERVA_FK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>8A989BCC-A566-7ADB-48CC-82B8F3EB5193</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CFED93FE-4340-173F-6D82-F9BEC05EDAF3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,101 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8F22273C-E9DF-02DF-0101-BBEE79CABDD2" name="PAGO">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>EA732B46-B4B7-F77B-E60A-C8C8F22E4A85</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_pago" id="2D8FBAA0-8142-70A5-C3BD-CDD8CE87642A">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>872C372B-6538-22FE-4799-6A42B9A90A03</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="monto_pago" id="EE45E1CC-DFB2-3166-1F11-D842F62D379B">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>4E6321AE-9F7A-3689-B648-E80E579E1FDC</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_pago" id="B42932BA-58FD-6F22-8B2B-91A3AAC60F59">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>D2BFEB05-C461-F1CC-EE1B-B8EC29A345DB</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="metodo_pago" id="50016A2D-E2DA-3E22-1660-1110C2AE62FA">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>C89F52A4-20F2-E0B8-B757-A11E159C7FEF</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESERVA_id_reserva" id="A3445601-E3E1-77EE-F597-9D060794E2F1">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>22C662B7-E727-17A2-3871-3D2B88739A3D</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9D01E41E-F109-385F-BB85-F1C5A163C156" referredColumn="5957C4EB-73C3-6AB8-F9EE-9D207CA48504"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="14D96FA1-CACB-D449-6EC4-E170D9A4E691" name="PAGO_PK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>9C3141F0-101F-3FAC-5E67-15EC5902438A</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2D8FBAA0-8142-70A5-C3BD-CDD8CE87642A"/>
+<colUsage columnID="A3445601-E3E1-77EE-F597-9D060794E2F1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C9243531-8A3B-10C4-5019-E368295423DE" name="PAGO_RESERVA_FK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>7E271F3D-A5B7-EED6-C5A4-77E0C3E73022</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A3445601-E3E1-77EE-F597-9D060794E2F1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

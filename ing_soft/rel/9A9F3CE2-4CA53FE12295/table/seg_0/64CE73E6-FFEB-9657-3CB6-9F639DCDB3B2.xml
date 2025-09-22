@@ -1,0 +1,138 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="64CE73E6-FFEB-9657-3CB6-9F639DCDB3B2" name="EMPLEADO">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>7B721C8E-84DD-0D20-5E77-A3A0E17712AF</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="numrut_empl" id="70D04C2F-F776-AC8C-6562-D37DD3B33310">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>4BF65DBA-C34E-2C74-CAE9-43A12F0B81DD</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_emp" id="1DA06D97-4315-FCD2-84B8-980BE37D48C7">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>1CFA2D89-4672-6737-D25B-EBE2E9665FA2</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ap_pat_empl" id="EAB9CF16-14AB-BD12-150A-D83CCD41F4B3">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>EF8E9F64-941D-0171-1AC5-4C8398216784</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ap_mat_empl" id="8A1A2337-75D9-25DA-1CF8-4591CE0E736B">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>ECF9BAFD-5069-F5C2-0D7A-63DFFACBFBD2</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion_empl" id="096303AC-98E8-CA14-2E87-CC260F00BF3F">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>5AAD0AFE-2750-DB45-A23E-F513DE2A19B8</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono_empl" id="23C39CF3-DD45-0704-B977-1CBC34CE5DE9">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>7DC433E3-DE7B-33E5-04F0-091A1633F9E5</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="email_empl" id="4B2C40EC-ED70-CC9E-376F-2887269281EC">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>38BF8976-9C4E-935A-05D3-46216ED09297</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="HOTEL_id_hotel" id="FE8F2795-24D3-AE8F-987F-8CDBF0C9B63F">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>663E561F-909F-E5B2-F27F-EF87D4EBA4BF</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D4CC9BCE-8071-773C-978F-888D09010137" referredColumn="6E757BD9-D1A9-59DD-6FD9-93AEAB40599F"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4CEFA299-7284-60E9-CB62-DA3594C28B19" name="EMPLEADO_PK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>5CA57621-C797-1E20-0667-7F1076A28C1C</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="70D04C2F-F776-AC8C-6562-D37DD3B33310"/>
+<colUsage columnID="FE8F2795-24D3-AE8F-987F-8CDBF0C9B63F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="665FA3DE-8295-07C0-E28F-39B5F0FA8B74" name="EMPLEADO_HOTEL_FK">
+<createdBy>Acer</createdBy>
+<createdTime>2025-09-22 02:22:10 UTC</createdTime>
+<generatorID>BDDE7D0E-B6E1-4957-BD6E-D2BBFE01027C</generatorID>
+<ownerDesignName>ing_soft</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FE8F2795-24D3-AE8F-987F-8CDBF0C9B63F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
